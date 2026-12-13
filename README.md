@@ -1,5 +1,7 @@
 # Maclet
 
+[![CI](https://github.com/sumant1122/maclet/actions/workflows/ci.yml/badge.svg)](https://github.com/sumant1122/maclet/actions/workflows/ci.yml)
+
 **Maclet** is a native macOS container runtime written in Rust. It creates, runs, and isolates Linux containers without depending on Docker Desktop, Colima, or containerd.
 
 > **The Elevator Pitch:**  
